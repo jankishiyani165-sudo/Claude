@@ -10,8 +10,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "SUM(credit-debit) GL Entry where root_type=Income and account_type=Income Account, FY2025",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): Ledger sales accounts (4.1.01 + 4.1.02) FY2025 = 458,930,415. The draft's 464,525,260 is reached only by adding 4.2.01 Discount Received 5,594,845, which is not revenue and was nil in FY2024. Difference 5,594,845. F-A2-001."
  },
  {
   "id": "CR-002",
@@ -24,8 +24,8 @@
   "period": "FY2024",
   "erp_testable": true,
   "proposed_test": "same, FY2024",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-019: Isolated one-shilling casting error on the face of the statement; part of the systemic pattern reported separately."
  },
  {
   "id": "CR-003",
@@ -38,8 +38,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "SUM(debit-credit) GL Entry for Cost of Goods Sold account group FY2025",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): Ledger cost of sales FY2025 = 353,173,663 (inventory consumed 315,099,014 agrees to KES 1; other direct costs 38,074,649). Difference 18,860,779, being depreciation of 18,860,777 never posted. F-A2-018."
  },
  {
   "id": "CR-004",
@@ -52,8 +52,8 @@
   "period": "FY2024",
   "erp_testable": true,
   "proposed_test": "same, FY2024",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-019: Isolated one-shilling casting error on the face of the statement; part of the systemic pattern reported separately."
  },
  {
   "id": "CR-005",
@@ -66,8 +66,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Revenue less cost of sales; arithmetic check",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-007: The pattern \u2014 never more than one shilling, present in every schedule \u2014 indicates the accounts were built from a workbook carrying unrounded decimals and displayed as whole shillings, so no table in the draft is guaranteed to cast until the underlying data is rounded once at source."
  },
  {
   "id": "CR-006",
@@ -80,8 +80,8 @@
   "period": "FY2024",
   "erp_testable": false,
   "proposed_test": "Revenue less cost of sales; arithmetic check",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-007: The pattern \u2014 never more than one shilling, present in every schedule \u2014 indicates the accounts were built from a workbook carrying unrounded decimals and displayed as whole shillings, so no table in the draft is guaranteed to cast until the underlying data is rounded once at source."
  },
  {
   "id": "CR-007",
@@ -94,8 +94,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "GL Entry other income accounts FY2025",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "VERIFIED",
+  "verdict_reason": "A2 (ERP): 4.2.02 Interest Income 15,563 + 4.2.05 Other Revenue 779,244 = 794,806 vs 794,807 (difference 1, rounding). F-A2-043."
  },
  {
   "id": "CR-008",
@@ -108,8 +108,8 @@
   "period": "FY2024",
   "erp_testable": true,
   "proposed_test": "same, FY2024",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): 4.2.03 Rent movement FY2024 = 845,000, not the 260,000 disclosed; ledger other income FY2024 = 1,567,359 vs draft 982,359. Difference 585,000. F-A2-044."
  },
  {
   "id": "CR-009",
@@ -122,8 +122,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "GL Entry administrative expense accounts FY2025",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): All Note 6 lines map to the ledger exactly except auditor's remuneration: ledger-supported total 34,417,710 vs draft 34,667,711 less 250,000. Difference 250,000. F-A2-042."
  },
  {
   "id": "CR-010",
@@ -136,8 +136,8 @@
   "period": "FY2024",
   "erp_testable": true,
   "proposed_test": "same, FY2024",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-027: One-shilling casting error in the comparative; part of the systemic pattern."
  },
  {
   "id": "CR-011",
@@ -150,8 +150,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "GL Entry establishment expense accounts FY2025",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-029: One-shilling casting error; part of the systemic pattern. The 150,000 impairment of an intangible asset that appears nowhere else is a disclosure matter for another workstream."
  },
  {
   "id": "CR-012",
@@ -164,8 +164,8 @@
   "period": "FY2024",
   "erp_testable": true,
   "proposed_test": "same, FY2024",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-029: One-shilling casting error; part of the systemic pattern. The 150,000 impairment of an intangible asset that appears nowhere else is a disclosure matter for another workstream."
  },
  {
   "id": "CR-013",
@@ -178,8 +178,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "GL Entry selling/marketing accounts FY2025",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "VERIFIED",
+  "verdict_reason": "A2 (ERP): Ledger-mapped total 28,434,192 vs draft 28,432,872; difference 1,320, below TRIVIAL_THRESHOLD 115,000. F-A2-043."
  },
  {
   "id": "CR-014",
@@ -192,8 +192,8 @@
   "period": "FY2024",
   "erp_testable": true,
   "proposed_test": "same, FY2024",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A5 F-A5-007: Either the 2024 charge was not taken to profit or loss as Note 15 asserts, or a 6,210,558 expense is missing from the 2024 comparatives, and both possibilities affect the 2024 profit of 5,474,820 by more than the whole of it."
  },
  {
   "id": "CR-015",
@@ -206,8 +206,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "GL Entry exchange gain/loss accounts FY2025",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "UNVERIFIED",
+  "verdict_reason": "A5 F-A5-022: A nil year-end retranslation difference in an entity that reported 7,983,354 the previous year and asserts continuing currency exposure suggests the year-end retranslation was not performed, and no hedging instrument is disclosed anywhere despite the policy claiming hedging is used."
  },
  {
   "id": "CR-016",
@@ -220,8 +220,8 @@
   "period": "FY2024",
   "erp_testable": true,
   "proposed_test": "same, FY2024",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-004: The comparative cash flow reports 7.5m generated from operations when, once the non-cash translation gain is stripped out, operations consumed cash \u2014 the opposite conclusion on the entity's ability to self-fund."
  },
  {
   "id": "CR-017",
@@ -234,8 +234,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Cross-foot of P&L lines above",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "VERIFIED",
+  "verdict_reason": "A1 F-A1-018: Records a clean foot for coverage."
  },
  {
   "id": "CR-018",
@@ -248,8 +248,8 @@
   "period": "FY2024",
   "erp_testable": false,
   "proposed_test": "Cross-foot of P&L lines above",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-019: Isolated one-shilling casting error on the face of the statement; part of the systemic pattern reported separately."
  },
  {
   "id": "CR-019",
@@ -262,8 +262,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "GL Entry interest expense accounts FY2025",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 F-A2-020: A lender's interest waiver has been credited to cost of sales and an equal amount debited to finance costs, so both captions are misstated by 19.7m even though profit is unaffected."
  },
  {
   "id": "CR-020",
@@ -276,8 +276,8 @@
   "period": "FY2024",
   "erp_testable": true,
   "proposed_test": "same, FY2024",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "VERIFIED",
+  "verdict_reason": "A2 (ERP): FY2024: 2,826,838 + 200,000 + 874 = 3,027,712 plus overdraft 1,088,879 = 4,116,591 exactly. F-A2-043."
  },
  {
   "id": "CR-021",
@@ -290,8 +290,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Operating profit less finance costs",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-007: The pattern \u2014 never more than one shilling, present in every schedule \u2014 indicates the accounts were built from a workbook carrying unrounded decimals and displayed as whole shillings, so no table in the draft is guaranteed to cast until the underlying data is rounded once at source."
  },
  {
   "id": "CR-022",
@@ -304,8 +304,8 @@
   "period": "FY2024",
   "erp_testable": false,
   "proposed_test": "Operating profit less finance costs",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-019: Isolated one-shilling casting error on the face of the statement; part of the systemic pattern reported separately."
  },
  {
   "id": "CR-023",
@@ -318,8 +318,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "GL Entry income tax expense account FY2025",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): No FY2025 tax expense exists in the ledger: account 5.2.03.01.01 Income Tax for the Current year has a nil balance and no FY2025 movement. F-A2-047."
  },
  {
   "id": "CR-024",
@@ -332,8 +332,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "PBT less tax; also net income per GL",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): Ledger FY2025 profit = 465,320,123 income less 433,653,661 expense = 31,666,461 vs draft 12,552,336. Difference 19,114,126, reconciling exactly to unposted depreciation 18,860,777 + unposted audit fee 250,000 - 1,321. F-A2-009."
  },
  {
   "id": "CR-025",
@@ -346,8 +346,8 @@
   "period": "FY2024",
   "erp_testable": true,
   "proposed_test": "PBT less tax; also net income per GL",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): Ledger FY2024 result is a LOSS of 177,102 vs draft profit 5,474,820. Difference 5,651,922. F-A2-010."
  },
  {
   "id": "CR-026",
@@ -360,8 +360,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Profit plus OCI (nil)",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A5 F-A5-035: A nil line referring to a reserve that does not exist under a model the company does not apply is residue from a template and misleads the reader about the measurement basis of the largest asset class."
  },
  {
   "id": "CR-027",
@@ -374,8 +374,8 @@
   "period": "31-Dec-2025",
   "erp_testable": true,
   "proposed_test": "GL Entry closing balance fixed asset + accumulated depreciation accounts at 2025-12-31",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): Ledger net PPE 369,713,363 vs draft 370,953,337 (difference 1,239,974); draft gross cost 561,842,858 and accumulated depreciation 190,889,521 have no ledger support (ledger 390,752,430 / 21,039,067) and disagree again with the 659,593,115 asset register. F-A2-005."
  },
  {
   "id": "CR-028",
@@ -388,8 +388,8 @@
   "period": "31-Dec-2024",
   "erp_testable": true,
   "proposed_test": "same at 2024-12-31",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): Ledger net PPE at 2024-12-31 = 358,172,212 vs draft 378,272,964; the comparative equals the ledger cost accounts before deducting accumulated depreciation. Difference 20,100,752. F-A2-006."
  },
  {
   "id": "CR-029",
@@ -402,8 +402,8 @@
   "period": "31-Dec-2025",
   "erp_testable": true,
   "proposed_test": "GL Entry tax receivable/payable account closing balance",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "UNVERIFIED",
+  "verdict_reason": "A2 (ERP): Account mapping ambiguous: the mapping that reproduces 2024 exactly gives 4,437,050 at 2025-12-31 vs draft 4,266,491 (difference 170,559); including the two withholding tax payable accounts would leave 7,226. F-A2-049."
  },
  {
   "id": "CR-030",
@@ -416,8 +416,8 @@
   "period": "31-Dec-2024",
   "erp_testable": true,
   "proposed_test": "same at 2024-12-31",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "UNVERIFIED",
+  "verdict_reason": "A2 F-A2-049: The prior year is exact; the current year is out by 170,559 on the same basis, with an alternative mapping that would close it."
  },
  {
   "id": "CR-031",
@@ -430,8 +430,8 @@
   "period": "31-Dec-2025",
   "erp_testable": true,
   "proposed_test": "GL Entry stock accounts closing balance; corroborate to Bin/Stock Ledger valuation",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): Agrees to the GL to the shilling (Stocks 64,948,033 + Stock Variances 70,423,799) but the Stock Ledger supports only 62,824,674 at 2025-12-31. Difference 72,547,158. F-A2-015, F-A2-016."
  },
  {
   "id": "CR-032",
@@ -444,8 +444,8 @@
   "period": "31-Dec-2024",
   "erp_testable": true,
   "proposed_test": "same at 2024-12-31",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): Ledger inventory at 2024-12-31 = 116,850,289 vs draft 115,728,493. Difference 1,121,796. F-A2-017."
  },
  {
   "id": "CR-033",
@@ -458,8 +458,8 @@
   "period": "31-Dec-2025",
   "erp_testable": true,
   "proposed_test": "GL Entry receivable accounts closing balance at 2025-12-31",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-037: Two one-shilling casting errors in the comparative; part of the systemic pattern."
  },
  {
   "id": "CR-034",
@@ -472,8 +472,8 @@
   "period": "31-Dec-2024",
   "erp_testable": true,
   "proposed_test": "same at 2024-12-31",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): Applying the 2025 mapping to 2024 gives 125,517,659 vs draft 124,743,442 (difference 774,217); the 272,578 related party line did not exist at 2024-12-31. F-A2-028."
  },
  {
   "id": "CR-035",
@@ -486,8 +486,8 @@
   "period": "31-Dec-2025",
   "erp_testable": true,
   "proposed_test": "GL Entry Cash + Bank account_type closing balance at 2025-12-31",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-023: The cash flow fails its one indispensable test \u2014 reconciling to the cash on the balance sheet \u2014 by one shilling, traceable to the operating sub-total."
  },
  {
   "id": "CR-036",
@@ -500,8 +500,8 @@
   "period": "31-Dec-2024",
   "erp_testable": true,
   "proposed_test": "same at 2024-12-31",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): Ledger positive bank 4,713,817 + cash/mobile 435,765 = 5,149,582 vs draft 5,548,182. Difference 398,600. F-A2-031."
  },
  {
   "id": "CR-037",
@@ -514,8 +514,8 @@
   "period": "31-Dec-2025",
   "erp_testable": false,
   "proposed_test": "Foot of current asset lines",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-007: The pattern \u2014 never more than one shilling, present in every schedule \u2014 indicates the accounts were built from a workbook carrying unrounded decimals and displayed as whole shillings, so no table in the draft is guaranteed to cast until the underlying data is rounded once at source."
  },
  {
   "id": "CR-038",
@@ -528,8 +528,8 @@
   "period": "31-Dec-2024",
   "erp_testable": false,
   "proposed_test": "Foot of current asset lines",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "VERIFIED",
+  "verdict_reason": "A1 F-A1-020: Records a clean foot for coverage; the 2025 grand total is dealt with separately."
  },
  {
   "id": "CR-039",
@@ -542,8 +542,8 @@
   "period": "31-Dec-2025",
   "erp_testable": true,
   "proposed_test": "Foot; and GL total assets",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): Ledger total assets at 2025-12-31 = 694,335,269 vs draft 695,843,502. Difference 1,508,233. F-A2-011."
  },
  {
   "id": "CR-040",
@@ -556,8 +556,8 @@
   "period": "31-Dec-2024",
   "erp_testable": true,
   "proposed_test": "Foot; and GL total assets",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): Ledger total assets at 2024-12-31, grossing overdrafts up to liabilities, = 610,225,777 vs draft 628,497,285. Difference 18,271,508. F-A2-012."
  },
  {
   "id": "CR-041",
@@ -570,8 +570,8 @@
   "period": "31-Dec-2025",
   "erp_testable": true,
   "proposed_test": "GL Entry share capital account balance",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-003: Share capital is a statutory disclosure whose components must multiply out, and a 24.9m discrepancy in the only equity instrument disclosed calls the whole equity section into question for an entity whose total equity is 32.1m."
  },
  {
   "id": "CR-042",
@@ -584,8 +584,8 @@
   "period": "31-Dec-2025",
   "erp_testable": true,
   "proposed_test": "GL Entry retained earnings + current year profit",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): Ledger equity at 2025-12-31 = 30,607,028 (assets less liabilities), implying retained earnings of 30,507,028 vs draft 32,045,046. Difference 1,538,018. F-A2-013."
  },
  {
   "id": "CR-043",
@@ -598,8 +598,8 @@
   "period": "31-Dec-2024",
   "erp_testable": true,
   "proposed_test": "same at 2024-12-31",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): Ledger equity at 2024-12-31 is NEGATIVE 1,054,565 vs draft 19,592,710. Difference 20,647,275. F-A2-013."
  },
  {
   "id": "CR-044",
@@ -612,8 +612,8 @@
   "period": "31-Dec-2025",
   "erp_testable": false,
   "proposed_test": "Foot of equity",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-006: Graded HIGH under the structural rule that a balance sheet which does not balance is an opinion-relevant defect; the monetary effect is only KES 1 and the lead reviewer may wish to re-grade on magnitude."
  },
  {
   "id": "CR-045",
@@ -626,8 +626,8 @@
   "period": "31-Dec-2024",
   "erp_testable": false,
   "proposed_test": "Foot of equity",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "VERIFIED",
+  "verdict_reason": "A1 F-A1-020: Records a clean foot for coverage; the 2025 grand total is dealt with separately."
  },
  {
   "id": "CR-046",
@@ -640,8 +640,8 @@
   "period": "31-Dec-2025",
   "erp_testable": true,
   "proposed_test": "GL Entry non-current loan accounts at 2025-12-31",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-039: One-shilling casting error in the comparative analysis; part of the systemic pattern. The roll-forward failure is reported separately."
  },
  {
   "id": "CR-047",
@@ -654,8 +654,8 @@
   "period": "31-Dec-2024",
   "erp_testable": true,
   "proposed_test": "same at 2024-12-31",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-039: One-shilling casting error in the comparative analysis; part of the systemic pattern. The roll-forward failure is reported separately."
  },
  {
   "id": "CR-048",
@@ -668,8 +668,8 @@
   "period": "31-Dec-2025",
   "erp_testable": true,
   "proposed_test": "GL Entry shareholder/director loan accounts at 2025-12-31",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 F-A2-054: A complete related party population is identifiable in the ERP and none of it is disclosed."
  },
  {
   "id": "CR-049",
@@ -682,8 +682,8 @@
   "period": "31-Dec-2024",
   "erp_testable": true,
   "proposed_test": "same at 2024-12-31",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 F-A2-037: A loan from a construction company, later transferred to a director, was presented in the prior year as a bank borrowing."
  },
  {
   "id": "CR-050",
@@ -696,8 +696,8 @@
   "period": "31-Dec-2024",
   "erp_testable": true,
   "proposed_test": "GL Entry overdraft account at 2024-12-31",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-038: Two one-shilling casting errors in the comparative; part of the systemic pattern."
  },
  {
   "id": "CR-051",
@@ -710,8 +710,8 @@
   "period": "31-Dec-2025",
   "erp_testable": true,
   "proposed_test": "GL Entry current portion loan accounts at 2025-12-31",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-039: One-shilling casting error in the comparative analysis; part of the systemic pattern. The roll-forward failure is reported separately."
  },
  {
   "id": "CR-052",
@@ -724,8 +724,8 @@
   "period": "31-Dec-2024",
   "erp_testable": true,
   "proposed_test": "same at 2024-12-31",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-039: One-shilling casting error in the comparative analysis; part of the systemic pattern. The roll-forward failure is reported separately."
  },
  {
   "id": "CR-053",
@@ -738,8 +738,8 @@
   "period": "31-Dec-2025",
   "erp_testable": true,
   "proposed_test": "GL Entry payable accounts closing balance at 2025-12-31",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 F-A2-021: A gain on settlement of a trade liability has been netted against cost of sales rather than presented as income, and was recorded after the year end with no disclosure."
  },
  {
   "id": "CR-054",
@@ -752,8 +752,8 @@
   "period": "31-Dec-2024",
   "erp_testable": true,
   "proposed_test": "same at 2024-12-31",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): On the same basis the 2024 residual is 86,450,519 vs draft 83,805,826. Difference 2,644,693. F-A2-040."
  },
  {
   "id": "CR-055",
@@ -766,8 +766,8 @@
   "period": "31-Dec-2025",
   "erp_testable": false,
   "proposed_test": "Foot of liabilities",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-006: Graded HIGH under the structural rule that a balance sheet which does not balance is an opinion-relevant defect; the monetary effect is only KES 1 and the lead reviewer may wish to re-grade on magnitude."
  },
  {
   "id": "CR-056",
@@ -780,8 +780,8 @@
   "period": "31-Dec-2024",
   "erp_testable": false,
   "proposed_test": "Foot of liabilities",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "VERIFIED",
+  "verdict_reason": "A1 F-A1-020: Records a clean foot for coverage; the 2025 grand total is dealt with separately."
  },
  {
   "id": "CR-057",
@@ -794,8 +794,8 @@
   "period": "31-Dec-2025",
   "erp_testable": false,
   "proposed_test": "Equity + liabilities must equal total assets",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-006: Graded HIGH under the structural rule that a balance sheet which does not balance is an opinion-relevant defect; the monetary effect is only KES 1 and the lead reviewer may wish to re-grade on magnitude."
  },
  {
   "id": "CR-058",
@@ -808,8 +808,8 @@
   "period": "01-Jan-2024",
   "erp_testable": true,
   "proposed_test": "GL Entry equity accounts opening 2024-01-01",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): Rolling the ledger back through the FY2024 result gives equity at 1-Jan-2024 of NEGATIVE 877,463 vs draft 14,117,890. Difference 14,995,353. F-A2-013."
  },
  {
   "id": "CR-059",
@@ -822,8 +822,8 @@
   "period": "01-Jan-2024",
   "erp_testable": true,
   "proposed_test": "GL Entry retained earnings at 2024-01-01",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): Implied opening retained earnings per the ledger is NEGATIVE 977,463 vs draft 14,017,890. F-A2-013."
  },
  {
   "id": "CR-060",
@@ -836,8 +836,8 @@
   "period": "31-Dec-2024",
   "erp_testable": false,
   "proposed_test": "Opening + profit; and agrees to SOFP",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "VERIFIED",
+  "verdict_reason": "A1 F-A1-021: The only statement in the draft that is arithmetically closed in every direction."
  },
  {
   "id": "CR-061",
@@ -850,8 +850,8 @@
   "period": "01-Jan-2025",
   "erp_testable": false,
   "proposed_test": "Must equal prior-year close",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "VERIFIED",
+  "verdict_reason": "A1 F-A1-021: The only statement in the draft that is arithmetically closed in every direction."
  },
  {
   "id": "CR-062",
@@ -864,8 +864,8 @@
   "period": "31-Dec-2025",
   "erp_testable": false,
   "proposed_test": "Opening + profit; and agrees to SOFP",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A5 F-A5-035: A nil line referring to a reserve that does not exist under a model the company does not apply is residue from a template and misleads the reader about the measurement basis of the largest asset class."
  },
  {
   "id": "CR-063",
@@ -878,8 +878,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Line present with nil in both years though no revaluation reserve exists in equity columns",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A3 F-A3-057: A nil line describing an accounting treatment the company does not apply is residual template text that contradicts the PPE policy."
  },
  {
   "id": "CR-064",
@@ -892,8 +892,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Line item present with no figure in either column; Note 10 shows 2024 unrealised gain 7,983,354",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-004: The comparative cash flow reports 7.5m generated from operations when, once the non-cash translation gain is stripped out, operations consumed cash \u2014 the opposite conclusion on the entity's ability to self-fund."
  },
  {
   "id": "CR-065",
@@ -906,8 +906,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Must equal Note 11 finance costs",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "VERIFIED",
+  "verdict_reason": "A1 F-A1-015: Two lines that always cancel add nothing and, more importantly, assert a nil interest accrual on half a billion shillings of borrowings that no note supports."
  },
  {
   "id": "CR-066",
@@ -920,8 +920,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "Cash actually paid for interest per GL/Payment Entry; equality with charge implies nil accrual",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): Interest paid is presented as identical to the accrued charge in both years, yet 19,675,046 of the FY2025 charge is a non-cash journal (ACC-JV-2026-04156-1) that was never paid. F-A2-055."
  },
  {
   "id": "CR-067",
@@ -934,8 +934,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Must equal Note 12(ii) payment during the period",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "VERIFIED",
+  "verdict_reason": "A1 F-A1-022: Records the clean portions of the cash flow for coverage."
  },
  {
   "id": "CR-068",
@@ -948,8 +948,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Must equal Note 13 charge for the year",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "VERIFIED",
+  "verdict_reason": "A1 F-A1-022: Records the clean portions of the cash flow for coverage."
  },
  {
   "id": "CR-069",
@@ -962,8 +962,8 @@
   "period": "FY2024",
   "erp_testable": false,
   "proposed_test": "Must equal Note 13 2024 charge for the year (18,363,622)",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-013: A three-way tie-out failure on the single largest non-cash adjustment shows the schedules were not agreed to each other, even though the amount itself is trivial."
  },
  {
   "id": "CR-070",
@@ -976,8 +976,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Closing less opening inventory per Note 14",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "VERIFIED",
+  "verdict_reason": "A1 F-A1-022: Records the clean portions of the cash flow for coverage."
  },
  {
   "id": "CR-071",
@@ -990,8 +990,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Closing less opening receivables per Note 15",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "VERIFIED",
+  "verdict_reason": "A1 F-A1-022: Records the clean portions of the cash flow for coverage."
  },
  {
   "id": "CR-072",
@@ -1004,8 +1004,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Closing less opening payables per Note 20",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "UNVERIFIED",
+  "verdict_reason": "A5 F-A5-029: Payables growing half as fast again as the purchases that generate them is either a genuine and severe stretching of supplier credit, which bears on going concern, or a cutoff error in purchases and inventory at the year end."
  },
  {
   "id": "CR-073",
@@ -1018,8 +1018,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Foot of operating section",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-004: The comparative cash flow reports 7.5m generated from operations when, once the non-cash translation gain is stripped out, operations consumed cash \u2014 the opposite conclusion on the entity's ability to self-fund."
  },
  {
   "id": "CR-074",
@@ -1032,8 +1032,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "Must equal Note 13 additions; test cash outflow on asset purchases",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-035: Same one-shilling offsetting pattern as the 2025 table; part of the systemic pattern."
  },
  {
   "id": "CR-075",
@@ -1046,8 +1046,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "GL Entry credits to bank loan accounts FY2025",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): Ledger bank borrowings fell 156,609,235 in FY2025; the cash flow shows a net 137,483,935 outflow. Difference 19,125,300, and neither the 11,000,000 Gilbi transfer nor the 19,675,046 interest compromise is a cash flow. F-A2-035."
  },
  {
   "id": "CR-076",
@@ -1060,8 +1060,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "GL Entry credits to shareholder loan accounts FY2025",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): Ledger shareholder loans rose 165,752,690 in FY2025; the cash flow shows a net 135,358,415 inflow. Difference 30,394,275 \u2014 the mirror of the bank borrowings error. The balance sheet is right; the cash flow statement is wrong. F-A2-035."
  },
  {
   "id": "CR-077",
@@ -1074,8 +1074,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "GL Entry debits to bank loan accounts FY2025",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): Ledger bank borrowings fell 156,609,235 in FY2025; the cash flow shows a net 137,483,935 outflow. Difference 19,125,300, and neither the 11,000,000 Gilbi transfer nor the 19,675,046 interest compromise is a cash flow. F-A2-035."
  },
  {
   "id": "CR-078",
@@ -1088,8 +1088,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "GL Entry debits to shareholder loan accounts FY2025",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): Ledger shareholder loans rose 165,752,690 in FY2025; the cash flow shows a net 135,358,415 inflow. Difference 30,394,275 \u2014 the mirror of the bank borrowings error. The balance sheet is right; the cash flow statement is wrong. F-A2-035."
  },
  {
   "id": "CR-079",
@@ -1102,8 +1102,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Foot of financing section",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "VERIFIED",
+  "verdict_reason": "A1 F-A1-022: Records the clean portions of the cash flow for coverage."
  },
  {
   "id": "CR-080",
@@ -1116,8 +1116,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Sum of operating, investing, financing",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-007: The pattern \u2014 never more than one shilling, present in every schedule \u2014 indicates the accounts were built from a workbook carrying unrounded decimals and displayed as whole shillings, so no table in the draft is guaranteed to cast until the underlying data is rounded once at source."
  },
  {
   "id": "CR-081",
@@ -1130,8 +1130,8 @@
   "period": "01-Jan-2025",
   "erp_testable": false,
   "proposed_test": "Must equal Note 16 prior-year net cash position",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-038: Two one-shilling casting errors in the comparative; part of the systemic pattern."
  },
  {
   "id": "CR-082",
@@ -1144,8 +1144,8 @@
   "period": "31-Dec-2025",
   "erp_testable": false,
   "proposed_test": "Must equal Note 16 / SOFP cash 8,046,776",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-007: The pattern \u2014 never more than one shilling, present in every schedule \u2014 indicates the accounts were built from a workbook carrying unrounded decimals and displayed as whole shillings, so no table in the draft is guaranteed to cast until the underlying data is rounded once at source."
  },
  {
   "id": "CR-083",
@@ -1158,8 +1158,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Framework statement; also cites IFRIC interpretations which do not form part of IFRS for SMEs",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A3 F-A3-036: The compliance statement conflates two different frameworks and is internally inconsistent with the Director's Report, weakening the explicit and unreserved statement S3.3 requires."
  },
  {
   "id": "CR-084",
@@ -1172,8 +1172,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Establishes presentation units for the whole document",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "VERIFIED",
+  "verdict_reason": "A4 F-A4-030: Accounting Policy 1 (p.10) states figures are 'rounded off to the nearest Shilling', so a whole-shilling presentation whose columns do not cast to the shilling is self-contradictory."
  },
  {
   "id": "CR-085",
@@ -1186,8 +1186,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Asserts lease activity; test whether Section 20 lease disclosures are present anywhere",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A3 F-A3-021: A blanket 'no commitments' statement is inconsistent with leasing arrangements, an ongoing land rent obligation and hire purchase agreements referred to in the Note 18 collateral paragraph."
  },
  {
   "id": "CR-086",
@@ -1200,8 +1200,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Recompute buildings depreciation charge from cost at stated rate",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-005: The director's report asserts that accounting policies were applied consistently with the prior year, yet the depreciation convention changed in a direction that increases the current-year charge by more than performance materiality and makes the two columns non-comparable."
  },
  {
   "id": "CR-087",
@@ -1214,8 +1214,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Recompute computer equipment depreciation on reducing balance",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-005: The director's report asserts that accounting policies were applied consistently with the prior year, yet the depreciation convention changed in a direction that increases the current-year charge by more than performance materiality and makes the two columns non-comparable."
  },
  {
   "id": "CR-088",
@@ -1228,8 +1228,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Recompute motor vehicle depreciation on reducing balance",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-005: The director's report asserts that accounting policies were applied consistently with the prior year, yet the depreciation convention changed in a direction that increases the current-year charge by more than performance materiality and makes the two columns non-comparable."
  },
  {
   "id": "CR-089",
@@ -1242,8 +1242,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Recompute plant and machinery depreciation on reducing balance",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-005: The director's report asserts that accounting policies were applied consistently with the prior year, yet the depreciation convention changed in a direction that increases the current-year charge by more than performance materiality and makes the two columns non-comparable."
  },
  {
   "id": "CR-090",
@@ -1256,8 +1256,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Rate table omits freehold land and leasehold land; Note 13 charges depreciation on leasehold land",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-009: An asset class carrying 21.4m of net book value is being amortised at a rate that appears nowhere in the accounting policies, and was not amortised at all in the comparative year."
  },
  {
   "id": "CR-091",
@@ -1270,8 +1270,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Heading appears three times in the policy; test for duplicated/orphaned template headings",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A3 F-A3-033: Categories abolished by IFRS 9 and never present in the IFRS for SMEs are described as the company's policy, which contradicts the declared framework and describes instruments the company does not hold."
  },
  {
   "id": "CR-092",
@@ -1284,8 +1284,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Policy section 1.4 contains no deferred tax recognition or measurement policy",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A5 F-A5-013: The draft simultaneously asserts that timing differences exist (the accelerated capital allowance reconciling items) and that no deferred tax arises from them, which cannot both be true."
  },
  {
   "id": "CR-093",
@@ -1298,8 +1298,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Services criterion listed under sale-of-goods recognition conditions",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A3 F-A3-039: The stated basis for recognising 464,525,260 of revenue omits transfer of risks and rewards, which is the determinative criterion for a manufacturer of tanks, and substitutes a criterion that does not apply to sales of goods."
  },
  {
   "id": "CR-094",
@@ -1312,8 +1312,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "Test for existence of any hedging/derivative instrument in the ERP",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A3 F-A3-025: A risk section that purports to cover the company's financial risk exposures while omitting its two largest ones is incomplete and potentially misleading, even though the IFRS for SMEs contains no IFRS 7 equivalent mandating quantitative risk disclosure."
  },
  {
   "id": "CR-095",
@@ -1326,8 +1326,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "Test loan terms in ERP; policy covers only currency and interest rate risk, omits credit and liquidity risk",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A3 F-A3-025: A risk section that purports to cover the company's financial risk exposures while omitting its two largest ones is incomplete and potentially misleading, even though the IFRS for SMEs contains no IFRS 7 equivalent mandating quantitative risk disclosure."
  },
  {
   "id": "CR-096",
@@ -1340,8 +1340,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "Contradicts principal activity (manufacturing plastic and steel tanks); test revenue item categories in ERP",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): Ledger sales accounts (4.1.01 + 4.1.02) FY2025 = 458,930,415. The draft's 464,525,260 is reached only by adding 4.2.01 Discount Received 5,594,845, which is not revenue and was nil in FY2024. Difference 5,594,845. F-A2-001."
  },
  {
   "id": "CR-097",
@@ -1354,8 +1354,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Opening + purchases - closing",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-025: Two one-shilling casting errors in the largest expense note; part of the systemic pattern."
  },
  {
   "id": "CR-098",
@@ -1368,8 +1368,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Foot of direct costs sub-schedule",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-007: The pattern \u2014 never more than one shilling, present in every schedule \u2014 indicates the accounts were built from a workbook carrying unrounded decimals and displayed as whole shillings, so no table in the draft is guaranteed to cast until the underlying data is rounded once at source."
  },
  {
   "id": "CR-099",
@@ -1382,8 +1382,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "GL Entry purchase/stock received accounts FY2025; corroborate to Purchase Invoice totals",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-025: Two one-shilling casting errors in the largest expense note; part of the systemic pattern."
  },
  {
   "id": "CR-100",
@@ -1396,8 +1396,8 @@
   "period": "01-Jan-2025",
   "erp_testable": false,
   "proposed_test": "Must equal prior-year closing stock",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-025: Two one-shilling casting errors in the largest expense note; part of the systemic pattern."
  },
  {
   "id": "CR-101",
@@ -1410,8 +1410,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Must equal Note 7 direct staff costs",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-025: Two one-shilling casting errors in the largest expense note; part of the systemic pattern."
  },
  {
   "id": "CR-102",
@@ -1424,8 +1424,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Entire depreciation charge allocated to cost of sales; must equal Note 13",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-013: A three-way tie-out failure on the single largest non-cash adjustment shows the schedules were not agreed to each other, even though the amount itself is trivial."
  },
  {
   "id": "CR-103",
@@ -1438,8 +1438,8 @@
   "period": "FY2024",
   "erp_testable": false,
   "proposed_test": "Compare to Note 13 2024 charge of 18,363,622",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-013: A three-way tie-out failure on the single largest non-cash adjustment shows the schedules were not agreed to each other, even though the amount itself is trivial."
  },
  {
   "id": "CR-104",
@@ -1452,8 +1452,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "GL Entry interest income account FY2025",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "VERIFIED",
+  "verdict_reason": "A2 (ERP): 4.2.02 Interest Income FY2025 = 15,563 exactly. F-A2-043."
  },
  {
   "id": "CR-105",
@@ -1466,8 +1466,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "GL Entry miscellaneous income account FY2025",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "VERIFIED",
+  "verdict_reason": "A2 (ERP): 4.2.05 Other Revenue FY2025 = 779,244 exactly. F-A2-043."
  },
  {
   "id": "CR-106",
@@ -1480,8 +1480,8 @@
   "period": "FY2024",
   "erp_testable": true,
   "proposed_test": "GL Entry rental income FY2024; nil in FY2025 despite lessor policy",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): 4.2.03 Rent movement FY2024 = 845,000, not the 260,000 disclosed; ledger other income FY2024 = 1,567,359 vs draft 982,359. Difference 585,000. F-A2-044."
  },
  {
   "id": "CR-107",
@@ -1494,8 +1494,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Must equal Note 7 indirect staff costs",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-027: One-shilling casting error in the comparative; part of the systemic pattern."
  },
  {
   "id": "CR-108",
@@ -1508,8 +1508,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "GL Entry audit fee account FY2025",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): Account 5.2.03.17 Audit Fee had zero FY2025 movement; the 1,132,000 prior-year provision was released to cost of sales, not to expense. Difference 250,000. F-A2-042."
  },
  {
   "id": "CR-109",
@@ -1522,8 +1522,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "GL Entry fines/penalties FY2025; non-deductible - reconcile to tax computation",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-027: One-shilling casting error in the comparative; part of the systemic pattern."
  },
  {
   "id": "CR-110",
@@ -1536,8 +1536,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "GL Entry donations FY2025",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-027: One-shilling casting error in the comparative; part of the systemic pattern."
  },
  {
   "id": "CR-111",
@@ -1550,8 +1550,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "GL Entry legal and professional FY2025",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-027: One-shilling casting error in the comparative; part of the systemic pattern."
  },
  {
   "id": "CR-112",
@@ -1564,8 +1564,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Foot of note",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-007: The pattern \u2014 never more than one shilling, present in every schedule \u2014 indicates the accounts were built from a workbook carrying unrounded decimals and displayed as whole shillings, so no table in the draft is guaranteed to cast until the underlying data is rounded once at source."
  },
  {
   "id": "CR-113",
@@ -1578,8 +1578,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "GL Entry direct salaries FY2025; corroborate to Salary Slip totals",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "VERIFIED",
+  "verdict_reason": "A2 (ERP): 5.1.01.04.02 Factory Salaries FY2025 = 16,439,926 exactly. F-A2-043."
  },
  {
   "id": "CR-114",
@@ -1592,8 +1592,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Foot of direct staff costs",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A5 F-A5-015: The reader cannot tell whether any of the 43,737,318 was paid to the three directors who are also the lenders of 395,663,090, which is precisely the relationship S33 exists to expose."
  },
  {
   "id": "CR-115",
@@ -1606,8 +1606,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "GL Entry indirect salaries FY2025; 176% increase on 4,764,515 prior year",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "UNVERIFIED",
+  "verdict_reason": "A5 F-A5-020: Administrative headcount cost nearly tripling while direct payroll rose 15% is not explained by the 45% revenue growth and is the pattern that would arise from a reclassification, a bonus, or expenditure that is in substance related party in nature."
  },
  {
   "id": "CR-116",
@@ -1620,8 +1620,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "GL Entry NSSF FY2025",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "VERIFIED",
+  "verdict_reason": "A2 (ERP): 5.1.01.04.03 NSSF Employer FY2025 = 1,678,320 exactly (note it sits in a factory/direct cost code but is disclosed as indirect). F-A2-043."
  },
  {
   "id": "CR-117",
@@ -1634,8 +1634,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Foot of indirect staff costs",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A5 F-A5-015: The reader cannot tell whether any of the 43,737,318 was paid to the three directors who are also the lenders of 395,663,090, which is precisely the relationship S33 exists to expose."
  },
  {
   "id": "CR-118",
@@ -1648,8 +1648,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Note contains no directors'/key management personnel remuneration disclosure",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A5 F-A5-015: The reader cannot tell whether any of the 43,737,318 was paid to the three directors who are also the lenders of 395,663,090, which is precisely the relationship S33 exists to expose."
  },
  {
   "id": "CR-119",
@@ -1662,8 +1662,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Foot of note; heading 'costs' vs P&L caption 'expenses'",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-007: The pattern \u2014 never more than one shilling, present in every schedule \u2014 indicates the accounts were built from a workbook carrying unrounded decimals and displayed as whole shillings, so no table in the draft is guaranteed to cast until the underlying data is rounded once at source."
  },
  {
   "id": "CR-120",
@@ -1676,8 +1676,8 @@
   "period": "FY2024",
   "erp_testable": true,
   "proposed_test": "No intangible asset appears in SOFP, Note 13 or any accounting policy",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): The only matching FY2024 movement is 5.2.03.37 Gain/Loss on Asset Disposal 150,000. No intangible asset account or asset category exists anywhere in the instance. F-A2-045."
  },
  {
   "id": "CR-121",
@@ -1690,8 +1690,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "GL Entry motor vehicle running FY2025; 92% of the sales and marketing caption",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A5 F-A5-017: Gross profit is overstated or understated by at least the 6,411,497 of motor vehicle, computer and leasehold land depreciation that is not a cost of production, which is 3.7 times performance materiality and directly affects the gross margin movement the draft leaves unexplained."
  },
  {
   "id": "CR-122",
@@ -1704,8 +1704,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Foot of note",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A5 F-A5-019: A caption in which 92% of the balance is something other than what the caption says is a presentation failure, and running costs of 26,186,640 against a 17,756,832 fleet require substantiation in their own right."
  },
  {
   "id": "CR-123",
@@ -1718,8 +1718,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Describes gains as losses",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "UNVERIFIED",
+  "verdict_reason": "A5 F-A5-022: A nil year-end retranslation difference in an entity that reported 7,983,354 the previous year and asserts continuing currency exposure suggests the year-end retranslation was not performed, and no hedging instrument is disclosed anywhere despite the policy claiming hedging is used."
  },
  {
   "id": "CR-124",
@@ -1732,8 +1732,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "GL Entry realised FX FY2025",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "VERIFIED",
+  "verdict_reason": "A2 (ERP): 5.2.02.03.01 credit 86,301 + 4.2.06 credit 58 = 86,359 vs 86,358 (difference 1). F-A2-043."
  },
  {
   "id": "CR-125",
@@ -1746,8 +1746,8 @@
   "period": "FY2024",
   "erp_testable": true,
   "proposed_test": "FY2025 unrealised nil despite foreign-currency borrowings; test FX revaluation entries at 2025-12-31",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-004: The comparative cash flow reports 7.5m generated from operations when, once the non-cash translation gain is stripped out, operations consumed cash \u2014 the opposite conclusion on the entity's ability to self-fund."
  },
  {
   "id": "CR-126",
@@ -1760,8 +1760,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "GL Entry interest expense FY2025; implies ~1.6% on 503m combined borrowings",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 F-A2-020: A lender's interest waiver has been credited to cost of sales and an equal amount debited to finance costs, so both captions are misstated by 19.7m even though profit is unaffected."
  },
  {
   "id": "CR-127",
@@ -1774,8 +1774,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "GL Entry overdraft interest FY2025",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "VERIFIED",
+  "verdict_reason": "A2 (ERP): Interest on Term Loan 379,720 + Interest Paid 7,516,018 = 7,895,738 (draft 7,895,739) plus overdraft 3,087 = 7,898,825 vs 7,898,826. Note the charge includes a 19,675,046 non-cash gross-up from journal ACC-JV-2026-04156-1. F-A2-043, F-A2-020."
  },
  {
   "id": "CR-128",
@@ -1788,8 +1788,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "GL Entry current tax charge FY2025",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): No FY2025 tax expense exists in the ledger: account 5.2.03.01.01 Income Tax for the Current year has a nil balance and no FY2025 movement. F-A2-047."
  },
  {
   "id": "CR-129",
@@ -1802,8 +1802,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "Nil deferred tax against 370.9m PPE and accelerated capital allowances; test for any deferred tax account in ERP",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-002: A rate reconciliation whose closing line is 2.8m away from the tax actually charged either conceals an unrecognised current tax liability or an undisclosed reconciling item, and it exceeds performance materiality."
  },
  {
   "id": "CR-130",
@@ -1816,8 +1816,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "30% of accounting profit 12,557,005",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-002: A rate reconciliation whose closing line is 2.8m away from the tax actually charged either conceals an unrecognised current tax liability or an undisclosed reconciling item, and it exceeds performance materiality."
  },
  {
   "id": "CR-131",
@@ -1830,8 +1830,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Negative add-back against 384,450 fines and 340,000 donations disclosed in Note 6",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-014: The reconciliation is the only place a reader can see why a 12.6m profit attracts 4,669 of tax, and it currently neither foots nor labels its own starting point."
  },
  {
   "id": "CR-132",
@@ -1844,8 +1844,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Implies temporary differences exist, yet deferred tax is nil",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-014: The reconciliation is the only place a reader can see why a 12.6m profit attracts 4,669 of tax, and it currently neither foots nor labels its own starting point."
  },
  {
   "id": "CR-133",
@@ -1858,8 +1858,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "32.7% of PBT untaxed with no explanation; entity reports only trading revenue",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-014: The reconciliation is the only place a reader can see why a 12.6m profit attracts 4,669 of tax, and it currently neither foots nor labels its own starting point."
  },
  {
   "id": "CR-134",
@@ -1872,8 +1872,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Foot of reconciliation",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-007: The pattern \u2014 never more than one shilling, present in every schedule \u2014 indicates the accounts were built from a workbook carrying unrounded decimals and displayed as whole shillings, so no table in the draft is guaranteed to cast until the underlying data is rounded once at source."
  },
  {
   "id": "CR-135",
@@ -1886,8 +1886,8 @@
   "period": "FY2024",
   "erp_testable": false,
   "proposed_test": "Reconciliation concludes 2,829,755 but P&L and Note 12(i) record nil tax for 2024",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-002: A rate reconciliation whose closing line is 2.8m away from the tax actually charged either conceals an unrecognised current tax liability or an undisclosed reconciling item, and it exceeds performance materiality."
  },
  {
   "id": "CR-136",
@@ -1900,8 +1900,8 @@
   "period": "31-Dec-2025",
   "erp_testable": true,
   "proposed_test": "Opening + payment + charge; agree to SOFP tax current account",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "UNVERIFIED",
+  "verdict_reason": "A2 (ERP): Account mapping ambiguous: the mapping that reproduces 2024 exactly gives 4,437,050 at 2025-12-31 vs draft 4,266,491 (difference 170,559); including the two withholding tax payable accounts would leave 7,226. F-A2-049."
  },
  {
   "id": "CR-137",
@@ -1914,8 +1914,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "GL Entry tax payments FY2025",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "UNVERIFIED",
+  "verdict_reason": "A2 (ERP): Query budget exhausted before the 66,956 tax payment was traced to a specific voucher."
  },
  {
   "id": "CR-138",
@@ -1928,8 +1928,8 @@
   "period": "01-Jan-2025",
   "erp_testable": false,
   "proposed_test": "Must equal prior-year closing cost",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-007: The pattern \u2014 never more than one shilling, present in every schedule \u2014 indicates the accounts were built from a workbook carrying unrounded decimals and displayed as whole shillings, so no table in the draft is guaranteed to cast until the underlying data is rounded once at source."
  },
  {
   "id": "CR-139",
@@ -1942,8 +1942,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "GL Entry debits to fixed asset accounts FY2025; corroborate to Asset doctype purchase_date",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-005: The director's report asserts that accounting policies were applied consistently with the prior year, yet the depreciation convention changed in a direction that increases the current-year charge by more than performance materiality and makes the two columns non-comparable."
  },
  {
   "id": "CR-140",
@@ -1956,8 +1956,8 @@
   "period": "31-Dec-2025",
   "erp_testable": false,
   "proposed_test": "Cross-foot of cost row and down the columns",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-007: The pattern \u2014 never more than one shilling, present in every schedule \u2014 indicates the accounts were built from a workbook carrying unrounded decimals and displayed as whole shillings, so no table in the draft is guaranteed to cast until the underlying data is rounded once at source."
  },
  {
   "id": "CR-141",
@@ -1970,8 +1970,8 @@
   "period": "01-Jan-2025",
   "erp_testable": false,
   "proposed_test": "Must equal prior-year closing accumulated depreciation",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-034: The table survives only because a KES 1 understatement in the cost total is cancelled by a KES 1 understatement in the P&M net book value; part of the systemic pattern."
  },
  {
   "id": "CR-142",
@@ -1984,8 +1984,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "Cross-foot; and GL Entry depreciation expense FY2025",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): Ledger FY2025 depreciation is 938,465 (computers 5,690 + vehicles 932,775) against a disclosed 19,799,242; 552,072,835 of the asset register carries calculate_depreciation = 0. Difference 18,860,777. F-A2-004."
  },
  {
   "id": "CR-143",
@@ -1998,8 +1998,8 @@
   "period": "31-Dec-2025",
   "erp_testable": false,
   "proposed_test": "Opening + charge; cross-foot",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-034: The table survives only because a KES 1 understatement in the cost total is cancelled by a KES 1 understatement in the P&M net book value; part of the systemic pattern."
  },
  {
   "id": "CR-144",
@@ -2012,8 +2012,8 @@
   "period": "31-Dec-2025",
   "erp_testable": false,
   "proposed_test": "Cost less accumulated depreciation; agree to SOFP",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-007: The pattern \u2014 never more than one shilling, present in every schedule \u2014 indicates the accounts were built from a workbook carrying unrounded decimals and displayed as whole shillings, so no table in the draft is guaranteed to cast until the underlying data is rounded once at source."
  },
  {
   "id": "CR-145",
@@ -2026,8 +2026,8 @@
   "period": "FY2024",
   "erp_testable": false,
   "proposed_test": "Cross-foot of 2024 charge row; compare to 18,363,772 in Note 4 and cash flow",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-005: The director's report asserts that accounting policies were applied consistently with the prior year, yet the depreciation convention changed in a direction that increases the current-year charge by more than performance materiality and makes the two columns non-comparable."
  },
  {
   "id": "CR-146",
@@ -2040,8 +2040,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Leasehold land depreciated in 2025 but nil in 2024 and no rate in the policy table",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-009: An asset class carrying 21.4m of net book value is being amortised at a rate that appears nowhere in the accounting policies, and was not amortised at all in the comparative year."
  },
  {
   "id": "CR-147",
@@ -2054,8 +2054,8 @@
   "period": "31-Dec-2024",
   "erp_testable": false,
   "proposed_test": "Cross-foot of 2024 NBV row",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-035: Same one-shilling offsetting pattern as the 2025 table; part of the systemic pattern."
  },
  {
   "id": "CR-148",
@@ -2068,8 +2068,8 @@
   "period": "31-Dec-2025",
   "erp_testable": false,
   "proposed_test": "No disclosure of PPE pledged as security despite legal charge described in Note 18 collateral",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-009: An asset class carrying 21.4m of net book value is being amortised at a rate that appears nowhere in the accounting policies, and was not amortised at all in the comparative year."
  },
  {
   "id": "CR-149",
@@ -2082,8 +2082,8 @@
   "period": "31-Dec-2025",
   "erp_testable": true,
   "proposed_test": "Identical in both years to the shilling; test Stock Ledger Entry / Bin valuation for raw material group at both dates",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): 'Materials 70,423,799' is the balance of account 1.2.02.07 Stock Variances, created by exactly two journals (65,423,799 posted 2022-12-31 by ACC-JV-2024-06122 and 5,000,000 posted 2024-12-31 by ACC-JV-2025-02676) with zero stock ledger support. F-A2-015."
  },
  {
   "id": "CR-150",
@@ -2096,8 +2096,8 @@
   "period": "31-Dec-2025",
   "erp_testable": true,
   "proposed_test": "Stock Ledger Entry WIP valuation at 2025-12-31",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): 64,948,033 agrees to GL account 1.2.02.03 Stocks exactly, but the Stock Ledger holds only 62,824,674 across all 22 warehouses (difference 2,123,359) and none of it is work in progress as captioned. F-A2-016."
  },
  {
   "id": "CR-151",
@@ -2110,8 +2110,8 @@
   "period": "31-Dec-2025",
   "erp_testable": false,
   "proposed_test": "Figure equals the total of the two lines above; caption appears to be a mislabelled total row",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-010: As drafted the note tells a reader the company holds 135.4m of merchandise goods on top of 135.4m of materials and work in progress, misstating the composition of 19% of total assets."
  },
  {
   "id": "CR-152",
@@ -2124,8 +2124,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "No disclosure of inventories pledged as security despite debenture over movable assets in Note 18 collateral",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-010: As drafted the note tells a reader the company holds 135.4m of merchandise goods on top of 135.4m of materials and work in progress, misstating the composition of 19% of total assets."
  },
  {
   "id": "CR-153",
@@ -2138,8 +2138,8 @@
   "period": "31-Dec-2025",
   "erp_testable": true,
   "proposed_test": "GL Entry receivable accounts at 2025-12-31 net of provision",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-037: Two one-shilling casting errors in the comparative; part of the systemic pattern."
  },
  {
   "id": "CR-154",
@@ -2152,8 +2152,8 @@
   "period": "31-Dec-2025",
   "erp_testable": true,
   "proposed_test": "GL Entry prepayment/deposit accounts at 2025-12-31",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-037: Two one-shilling casting errors in the comparative; part of the systemic pattern."
  },
  {
   "id": "CR-155",
@@ -2166,8 +2166,8 @@
   "period": "31-Dec-2025",
   "erp_testable": true,
   "proposed_test": "Unchanged from prior year; no related party note exists in the draft",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-037: Two one-shilling casting errors in the comparative; part of the systemic pattern."
  },
  {
   "id": "CR-156",
@@ -2180,8 +2180,8 @@
   "period": "31-Dec-2025",
   "erp_testable": true,
   "proposed_test": "Gross receivables before provision at 2025-12-31",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-017: An allowance that does not move by one shilling while the book it covers grows by 40% is an unexercised estimate, and no ageing is disclosed against which it could be tested."
  },
  {
   "id": "CR-157",
@@ -2194,8 +2194,8 @@
   "period": "31-Dec-2025",
   "erp_testable": true,
   "proposed_test": "Unchanged to the shilling while gross receivables grew 50,554,171 (39%); test ageing of overdue receivables",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): The 6,210,558 balance agrees exactly, but it did not move while gross receivables rose 49,893,420 and at least 2,077,000 has had no activity since 2022-12-08. F-A2-027."
  },
  {
   "id": "CR-158",
@@ -2208,8 +2208,8 @@
   "period": "31-Dec-2025",
   "erp_testable": false,
   "proposed_test": "Foot of note; agree to SOFP",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-007: The pattern \u2014 never more than one shilling, present in every schedule \u2014 indicates the accounts were built from a workbook carrying unrounded decimals and displayed as whole shillings, so no table in the draft is guaranteed to cast until the underlying data is rounded once at source."
  },
  {
   "id": "CR-159",
@@ -2222,8 +2222,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "No ageing analysis or credit risk disclosure accompanies the provision",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-017: An allowance that does not move by one shilling while the book it covers grows by 40% is an unexercised estimate, and no ageing is disclosed against which it could be tested."
  },
  {
   "id": "CR-160",
@@ -2236,8 +2236,8 @@
   "period": "31-Dec-2025",
   "erp_testable": true,
   "proposed_test": "GL Entry cash/mobile money accounts at 2025-12-31",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-038: Two one-shilling casting errors in the comparative; part of the systemic pattern."
  },
  {
   "id": "CR-161",
@@ -2250,8 +2250,8 @@
   "period": "31-Dec-2025",
   "erp_testable": true,
   "proposed_test": "GL Entry bank accounts at 2025-12-31; test for duplicate imports and unreconciled items",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-038: Two one-shilling casting errors in the comparative; part of the systemic pattern."
  },
  {
   "id": "CR-162",
@@ -2264,8 +2264,8 @@
   "period": "31-Dec-2025",
   "erp_testable": false,
   "proposed_test": "Foot; compare to cash flow closing figure 8,046,777",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-007: The pattern \u2014 never more than one shilling, present in every schedule \u2014 indicates the accounts were built from a workbook carrying unrounded decimals and displayed as whole shillings, so no table in the draft is guaranteed to cast until the underlying data is rounded once at source."
  },
  {
   "id": "CR-163",
@@ -2278,8 +2278,8 @@
   "period": "31-Dec-2025",
   "erp_testable": false,
   "proposed_test": "500,000 x 1,000 = 500,000,000, not 100,000",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-003: Share capital is a statutory disclosure whose components must multiply out, and a 24.9m discrepancy in the only equity instrument disclosed calls the whole equity section into question for an entity whose total equity is 32.1m."
  },
  {
   "id": "CR-164",
@@ -2292,8 +2292,8 @@
   "period": "31-Dec-2025",
   "erp_testable": true,
   "proposed_test": "25,000 x 1,000 = 25,000,000, not 100,000; test share capital per ERP",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-003: Share capital is a statutory disclosure whose components must multiply out, and a 24.9m discrepancy in the only equity instrument disclosed calls the whole equity section into question for an entity whose total equity is 32.1m."
  },
  {
   "id": "CR-165",
@@ -2306,8 +2306,8 @@
   "period": "31-Dec-2025",
   "erp_testable": true,
   "proposed_test": "GL Entry per-lender loan account balances at 2025-12-31",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-012: The security disclosure is unusable: it pledges assets to lenders that do not appear to exist in these accounts while leaving 97.5% of the debt with no stated collateral, so a reader cannot assess what is encumbered."
  },
  {
   "id": "CR-166",
@@ -2320,8 +2320,8 @@
   "period": "31-Dec-2025",
   "erp_testable": true,
   "proposed_test": "GL Entry KCB loan account at 2025-12-31",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-012: The security disclosure is unusable: it pledges assets to lenders that do not appear to exist in these accounts while leaving 97.5% of the debt with no stated collateral, so a reader cannot assess what is encumbered."
  },
  {
   "id": "CR-167",
@@ -2334,8 +2334,8 @@
   "period": "31-Dec-2025",
   "erp_testable": true,
   "proposed_test": "GL Entry M Oriental loan account at 2025-12-31; new lender in FY2025",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-012: The security disclosure is unusable: it pledges assets to lenders that do not appear to exist in these accounts while leaving 97.5% of the debt with no stated collateral, so a reader cannot assess what is encumbered."
  },
  {
   "id": "CR-168",
@@ -2348,8 +2348,8 @@
   "period": "31-Dec-2025",
   "erp_testable": false,
   "proposed_test": "Foot of lender analysis; must equal non-current plus current split",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-001: A 30.4m debt movement is presented against the wrong counterparty class, so a reader cannot tell whether the company repaid banks or was refinanced by its shareholders \u2014 the single most decision-relevant fact for an entity with 663.7m liabilities and 32.1m equity."
  },
  {
   "id": "CR-169",
@@ -2362,8 +2362,8 @@
   "period": "31-Dec-2024",
   "erp_testable": false,
   "proposed_test": "Foot of 2024 lender analysis",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-001: A 30.4m debt movement is presented against the wrong counterparty class, so a reader cannot tell whether the company repaid banks or was refinanced by its shareholders \u2014 the single most decision-relevant fact for an entity with 663.7m liabilities and 32.1m equity."
  },
  {
   "id": "CR-170",
@@ -2376,8 +2376,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "No interest rates, maturity profile, or repayment terms disclosed for any facility",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "VERIFIED",
+  "verdict_reason": "A4 F-A4-010: The corporate information page and the borrowings note cannot both be describing the company's actual banking relationships."
  },
  {
   "id": "CR-171",
@@ -2390,8 +2390,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Bank of Baroda and Prime Bank appear nowhere in the Note 18 lender analysis",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-012: The security disclosure is unusable: it pledges assets to lenders that do not appear to exist in these accounts while leaving 97.5% of the debt with no stated collateral, so a reader cannot assess what is encumbered."
  },
  {
   "id": "CR-172",
@@ -2404,8 +2404,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Directors' guarantee is a related party transaction with no Section 33 disclosure",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-012: The security disclosure is unusable: it pledges assets to lenders that do not appear to exist in these accounts while leaving 97.5% of the debt with no stated collateral, so a reader cannot assess what is encumbered."
  },
  {
   "id": "CR-173",
@@ -2418,8 +2418,8 @@
   "period": "31-Dec-2025",
   "erp_testable": true,
   "proposed_test": "GL Entry shareholder loan accounts at 2025-12-31; 12.3x total equity",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-001: A 30.4m debt movement is presented against the wrong counterparty class, so a reader cannot tell whether the company repaid banks or was refinanced by its shareholders \u2014 the single most decision-relevant fact for an entity with 663.7m liabilities and 32.1m equity."
  },
  {
   "id": "CR-174",
@@ -2432,8 +2432,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "No terms, interest rate, repayment date, subordination or counterparty identity disclosed",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A5 F-A5-014: The single largest item on the balance sheet and the year's largest cash flows are related party transactions, and the document contains no related party disclosure of any kind."
  },
  {
   "id": "CR-175",
@@ -2446,8 +2446,8 @@
   "period": "31-Dec-2025",
   "erp_testable": true,
   "proposed_test": "GL Entry payable accounts at 2025-12-31; corroborate to Purchase Invoice outstanding",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 F-A2-021: A gain on settlement of a trade liability has been netted against cost of sales rather than presented as income, and was recorded after the year end with no disclosure."
  },
  {
   "id": "CR-176",
@@ -2460,8 +2460,8 @@
   "period": "31-Dec-2025",
   "erp_testable": true,
   "proposed_test": "GL Entry VAT control account at 2025-12-31",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "VERIFIED",
+  "verdict_reason": "A2 (ERP): VAT control 8,717,056 less Withholding VAT Claimable 2% 3,509,552 = 5,207,504 vs 5,207,715 (difference 211). F-A2-038."
  },
  {
   "id": "CR-177",
@@ -2474,8 +2474,8 @@
   "period": "31-Dec-2025",
   "erp_testable": true,
   "proposed_test": "Negative liability presented within payables",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): All 2.2.01.01.* payroll accounts net to a DEBIT of 723,209 at 2025-12-31 against the disclosed (385,289). Difference 337,920. F-A2-039."
  },
  {
   "id": "CR-178",
@@ -2488,8 +2488,8 @@
   "period": "31-Dec-2025",
   "erp_testable": true,
   "proposed_test": "GL Entry other payables at 2025-12-31",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "UNVERIFIED",
+  "verdict_reason": "A2 (ERP): Account mapping ambiguous: no combination of ledger accounts reproduces 6,508,801, although the payables total reconciles in aggregate to within 29,786. F-A2-041."
  },
  {
   "id": "CR-179",
@@ -2502,8 +2502,8 @@
   "period": "31-Dec-2024",
   "erp_testable": true,
   "proposed_test": "Negative other payables in comparative",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-016: Debit balances presented inside trade and other payables offset liabilities against assets, which is prohibited unless a right of set-off exists, and here they simply look like unreconciled control accounts."
  },
  {
   "id": "CR-180",
@@ -2516,8 +2516,8 @@
   "period": "31-Dec-2025",
   "erp_testable": false,
   "proposed_test": "Foot of note; agree to SOFP",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A1 F-A1-016: Debit balances presented inside trade and other payables offset liabilities against assets, which is prohibited unless a right of set-off exists, and here they simply look like unreconciled control accounts."
  },
  {
   "id": "CR-181",
@@ -2530,8 +2530,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "Test for open Purchase Orders and capital commitments at 2025-12-31",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): 65 submitted, unreceived, non-closed Purchase Orders dated 2025 were outstanding at 31-Dec-2025: 118,600,057 gross, 20,975,578 undelivered. F-A2-050."
  },
  {
   "id": "CR-182",
@@ -2544,8 +2544,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Unresolved placeholder; amount of guarantee not quantified",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A5 F-A5-025: The directors state an opinion on the outcome of obligations whose magnitude the document does not disclose, and an unquantified contingent liability of unknown size is a completeness gap that could be of any amount relative to equity of 32,145,046."
  },
  {
   "id": "CR-183",
@@ -2558,8 +2558,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Unresolved placeholder; amount of letter of credit not quantified",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A5 F-A5-024: Four separate parts of the document evidence lease, hire purchase and letter of credit obligations, and the commitments note denies all of them."
  },
  {
   "id": "CR-184",
@@ -2572,8 +2572,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Consolidated Bank and I&M Bank not in Note 18; 'coirse' misspelling",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A5 F-A5-025: The directors state an opinion on the outcome of obligations whose magnitude the document does not disclose, and an unquantified contingent liability of unknown size is a completeness gap that could be of any amount relative to equity of 32,145,046."
  },
  {
   "id": "CR-185",
@@ -2586,8 +2586,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Boilerplate restatement note with no nature or amount of any adjustment",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A5 F-A5-028: A boilerplate restatement note in a first-year audit, standing above three unexplained comparative discrepancies, tells the reader nothing and leaves the opening balances unsupported."
  },
  {
   "id": "CR-186",
@@ -2600,8 +2600,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Assertion covering 395.7m shareholder loans with no supporting basis",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "UNVERIFIED",
+  "verdict_reason": "A1 F-A1-042: Recording these as untestable rather than clean, so the coverage table does not imply they were footed."
  },
  {
   "id": "CR-187",
@@ -2614,8 +2614,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Cites IAS 10; under IFRS for SMEs the applicable requirement is Section 32",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A3 F-A3-037: Citing standards from a framework the entity does not apply undermines the compliance statement and signals that the disclosure checklist used was a full-IFRS one."
  },
  {
   "id": "CR-188",
@@ -2628,8 +2628,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Notes are numbered 3-25; no Note 1 or Note 2 exists and no related party note appears at any number",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "VERIFIED",
+  "verdict_reason": "A3 F-A3-038: A mandatory Section 32 disclosure is missing and, because the authorisation dates are all blank, cannot be inferred from anywhere else in the document."
  },
  {
   "id": "CR-189",
@@ -2642,8 +2642,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Cover carries a comma in the date; body pages use '31 December 2025'",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "VERIFIED",
+  "verdict_reason": "A4 F-A4-031: A single inconsistent date format on the front cover is the first thing a reader sees."
  },
  {
   "id": "CR-190",
@@ -2656,8 +2656,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Index points to pages 5-6; the document jumps from page 4 to page 7 and contains no auditor's report",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A5 F-A5-001: Every conclusion the reviewer might draw about opinion coherence depends on an opinion that is not in the draft, so the coherence of the report as an argument cannot be established at all."
  },
  {
   "id": "CR-191",
@@ -2670,8 +2670,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Index says policies 11-15 and notes 16-21; statement footers say policies 11-16 and notes 17-24",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A3 F-A3-053: Three separate page ranges are given for the same content and none of them matches the document as paginated, so the approval statement does not identify the statements actually being approved."
  },
  {
   "id": "CR-192",
@@ -2684,8 +2684,8 @@
   "period": "n/a",
   "erp_testable": false,
   "proposed_test": "Static corporate datum",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "VERIFIED",
+  "verdict_reason": "A3 F-A3-046: This is almost certainly why the notes begin at 3 \u2014 the general information and accounting policies notes that would occupy positions 1 and 2 were never written."
  },
  {
   "id": "CR-193",
@@ -2698,8 +2698,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "Principal bankers listed as I&M, KCB, Equity; Note 18 lists GT Bank, KCB, M Oriental; test bank accounts in ERP",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A2 (ERP): I&M accounts do exist (KES 101,948, USD 140,215 plus the IPF facility), but the ledger also holds live balances or borrowings at Equity, KCB, M Oriental, GT Bank, KWFT and CIB, while Note 18 names Bank of Baroda and Prime Bank, neither of which appears in the chart of accounts. F-A2-052."
  },
  {
   "id": "CR-194",
@@ -2712,8 +2712,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Unresolved placeholder in the I&M Bank branch field",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "VERIFIED",
+  "verdict_reason": "A3 F-A3-061: A visible placeholder in a document being presented for board approval, alongside the two 'Kshs XXXX' placeholders in Note 22, indicates the draft has not been through a completeness check."
  },
  {
   "id": "CR-195",
@@ -2726,8 +2726,8 @@
   "period": "n/a",
   "erp_testable": false,
   "proposed_test": "Static corporate datum",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "UNVERIFIED",
+  "verdict_reason": "Static corporate datum or narrative assertion with no independent source in the draft or the ERP; closable only by inspecting the underlying record or asking management."
  },
  {
   "id": "CR-196",
@@ -2740,8 +2740,8 @@
   "period": "n/a",
   "erp_testable": false,
   "proposed_test": "Static corporate datum",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "VERIFIED",
+  "verdict_reason": "A3 F-A3-046: This is almost certainly why the notes begin at 3 \u2014 the general information and accounting policies notes that would occupy positions 1 and 2 were never written."
  },
  {
   "id": "CR-197",
@@ -2754,8 +2754,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Three directors listed; report text throughout refers to 'the director' singular",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "VERIFIED",
+  "verdict_reason": "A3 F-A3-054: Three directors are named at p.3, so the singular is wrong throughout, and the statutory requirement is to name those who served during the year rather than those in office at the reporting date."
  },
  {
   "id": "CR-198",
@@ -2768,8 +2768,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Turnover 464.5m and net assets 32.1m tested against Companies Act 2015 s.624 small company thresholds",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A3 F-A3-006: On the figures in the draft the entity cannot satisfy two of the three statutory conditions on any credible reading of the thresholds, so the statement that the accounts are prepared under the small companies regime is untrue."
  },
  {
   "id": "CR-199",
@@ -2782,8 +2782,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Statutory reference for the small companies regime claim",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A3 F-A3-006: On the figures in the draft the entity cannot satisfy two of the three statutory conditions on any credible reading of the thresholds, so the statement that the accounts are prepared under the small companies regime is untrue."
  },
  {
   "id": "CR-200",
@@ -2796,8 +2796,8 @@
   "period": "FY2025",
   "erp_testable": true,
   "proposed_test": "Test for any dividend declaration or payment in the ERP",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "VERIFIED",
+  "verdict_reason": "A2 (ERP): Account 3.3 Dividends Paid exists with ZERO GL entries in the instance's entire history; total equity account movement in FY2025 is 4,868 and in FY2024 is (4,752). F-A2-051."
  },
  {
   "id": "CR-201",
@@ -2810,8 +2810,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Events after reporting period statement by a single director for a three-director board",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "UNVERIFIED",
+  "verdict_reason": "A5 F-A5-037: An assertion about the period up to the report date cannot be evaluated when the report date is blank, and a seven-month window in a highly geared entity with 395,663,090 of demand-risk shareholder debt is precisely where a subsequent event would matter."
  },
  {
   "id": "CR-202",
@@ -2824,8 +2824,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Going concern assertion; liabilities 663.7m against equity 32.1m, gearing 20.6x",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "UNVERIFIED",
+  "verdict_reason": "A3 F-A3-003: The conditions that would ordinarily drive an ISA 570 material-uncertainty or emphasis decision are present on the face of the statements, yet the auditor's conclusion is absent from the document."
  },
  {
   "id": "CR-203",
@@ -2838,8 +2838,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "New auditor appointed in year; no reference to opening balance procedures or predecessor",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A3 F-A3-007: The document simultaneously claims a regime it does not qualify for and behaves in every other respect as a non-small company, indicating the wording is unconsidered template text rather than a deliberate election."
  },
  {
   "id": "CR-204",
@@ -2852,8 +2852,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Document ends at page 21; the same 7-to-24 reference repeats on pages 5, 7, 8 and 9",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A3 F-A3-053: Three separate page ranges are given for the same content and none of them matches the document as paginated, so the approval statement does not identify the statements actually being approved."
  },
  {
   "id": "CR-205",
@@ -2866,8 +2866,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Blank approval date; hardcoded year 2026",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A5 F-A5-002: An unsigned, undated set of financial statements cannot support a directors' approval assertion, an auditor's report dated after it, or the subsequent events assertions in the Director's Report and Note 25."
  },
  {
   "id": "CR-206",
@@ -2880,8 +2880,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Going concern assertion in the responsibility statement",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "UNVERIFIED",
+  "verdict_reason": "A3 F-A3-003: The conditions that would ordinarily drive an ISA 570 material-uncertainty or emphasis decision are present on the face of the statements, yet the auditor's conclusion is absent from the document."
  },
  {
   "id": "CR-207",
@@ -2894,8 +2894,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Two directors named beneath a single signature line",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A5 F-A5-002: An unsigned, undated set of financial statements cannot support a directors' approval assertion, an auditor's report dated after it, or the subsequent events assertions in the Director's Report and Note 25."
  },
  {
   "id": "CR-208",
@@ -2908,8 +2908,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Blank approval date",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A5 F-A5-002: An unsigned, undated set of financial statements cannot support a directors' approval assertion, an auditor's report dated after it, or the subsequent events assertions in the Director's Report and Note 25."
  },
  {
   "id": "CR-209",
@@ -2922,8 +2922,8 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Blank approval date on the face of the balance sheet",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "CONTRADICTED",
+  "verdict_reason": "A5 F-A5-002: An unsigned, undated set of financial statements cannot support a directors' approval assertion, an auditor's report dated after it, or the subsequent events assertions in the Director's Report and Note 25."
  },
  {
   "id": "CR-210",
@@ -2936,7 +2936,7 @@
   "period": "FY2025",
   "erp_testable": false,
   "proposed_test": "Parenthetical appears to be a spreadsheet cross-reference remnant rather than a caption",
-  "verdict": null,
-  "verdict_reason": null
+  "verdict": "VERIFIED",
+  "verdict_reason": "A4 F-A4-034: A preparer's cross-reference has been left inside the caption on the face of the balance sheet."
  }
 ]
